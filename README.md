@@ -1,12 +1,43 @@
-# React + Vite
+# ERAM — Enhanced Recognition of Autistic Markers
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio y plataforma de concientización y detección temprana de autismo (TEA).
 
-Currently, two official plugins are available:
+**Demo en vivo:** https://eram.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Qué incluye
 
-## Expanding the ESLint configuration
+- **Centro de información (ASD Info-center):** material educativo sobre el espectro autista para familias y docentes.
+- **Screening asistido por IA:** cuestionarios para padres y cuidadores con scoring asistido.
+- **Screening basado en juegos:** tareas interactivas para observar respuestas conductuales y cognitivas.
+- **Módulo con webcam:** observación de expresiones faciales y atención mediante modelos de visión por computadora.
+- **Chatbot 24/7** de orientación y **foro** para la comunidad.
+- **Multilenguaje:** interfaz en inglés y urdu.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Stack
+
+- **Frontend:** React + Vite, React Router, Axios, AOS (animaciones), Font Awesome.
+- **Datos y autenticación:** Supabase.
+- **API:** [eram-backend](https://github.com/krikodium/eram-backend) (Express + PostgreSQL).
+
+## Correr el proyecto
+
+```bash
+npm install
+npm run dev      # entorno de desarrollo
+npm run build    # build de producción
+npm run preview  # previsualizar el build
+npm run lint
+```
+
+Necesitás un archivo `.env` con las credenciales de Supabase y la URL de la API.
+
+## Tests de API
+
+```bash
+npm run test:api          # suite completa
+npm run test:api:quick    # chequeo rápido
+```
+
+## Deploy
+
+Frontend en Vercel, API en Render.
